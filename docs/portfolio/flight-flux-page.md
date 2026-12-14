@@ -2,8 +2,7 @@
 
 Paste-ready copy for a standalone Squarespace page (suggested URL slug: `/flight-flux`).
 Each `##` heading is a Text block heading; `[Image: …]` lines mark where an image or video
-block goes. The one line marked **CONFIRM** is a guess about why you started the project, so
-check it before publishing.
+block goes.
 
 ---
 
@@ -17,11 +16,11 @@ check it before publishing.
 
 ## Where it came from
 
-When I was in college in Los Angeles, my roommate lived in Chicago. And if there's one thing you need to know about these cities and winter, it's that January is brutally cold in Chicago and can be perfectly pleasant in LA. In early 2014, there was the Polar Vortex in the American Midwest and LA was it's usual warm self. 
+When I was in college in Los Angeles, my roommate lived in Chicago. And if there's one thing you need to know about these cities and winter, it's that January is brutally cold in Chicago and can be perfectly pleasant in LA. In early 2014, there was the Polar Vortex in the American Midwest and LA was its usual warm self. 
 
-My memory is that on the day he flew back to LA, the temperature swing from takeoff to landing was 100 degrees Farenheit which only really makes sense for January 6th and there's no reason he would have returned a full week before classes resumed. 
+My memory is that on the day he flew back to LA, the temperature swing from takeoff to landing was 100 degrees Fahrenheit which only really makes sense for January 6th and there's no reason he would have returned a full week before classes resumed. 
 
-Spotty memory aside, I remember thinking when he shared this with me that it'd be interesting know which flights had the biggest temperature swings from takeoff to landing given the differences in climates between the two cities. 
+Spotty memory aside, I remember thinking when he shared this with me that it'd be interesting to know which flights had the biggest temperature swings from takeoff to landing given the differences in climates between the two cities. 
 
 That curiosity sat dormant for several years before I returned to it and built Flight Flux to answer this question.
 
@@ -70,7 +69,7 @@ None of this shows up on screen, which I think is kind of the point. It just loo
 
 ## How I built it
 
-I built Flight Flux with Claude Code . I wrote the plan first (what it should look like, the design rules, which free data sources to use), and then worked through it in phases: the server, the globe, the hover and detail panel, the cockpit, the loading sequence and the polish. The first full version came together in a couple of hours, and the following days were mostly measuring how it behaved live and tuning it.
+I built Flight Flux with Claude Code. I wrote the plan first (what it should look like, the design rules, which free data sources to use), and then worked through it in phases: the server, the globe, the hover and detail panel, the cockpit, the loading sequence and the polish. The first full version came together in an evening, and the following weeks were mostly measuring how it behaved live and tuning it.
 
 ## What's next
 
