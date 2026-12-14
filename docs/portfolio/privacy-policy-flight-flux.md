@@ -27,6 +27,12 @@ You can remove all of it at any time by clearing your browser's site data for Fl
 
 **Flight and weather data.** Flight positions, routes and temperatures are retrieved by our servers from OpenSky Network, adsbdb and Open-Meteo. Your browser does not contact these services, and no information about you is sent to them.
 
+## 3. Add to Section 8 (Data Retention and Deletion)
+
+Place after the Money Mondays paragraph and before the SMS paragraph, matching the "For [app], …" pattern of the others.
+
+For Flight Flux, which does not use accounts, we do not retain any personal data. Information stored in your web browser stays on your device until you clear your browser's site data, and Cloudflare's request logs are deleted automatically after 7 days. Because we hold nothing that identifies you, there is no Flight Flux data to request deletion of.
+
 ## Basis in the code (for keeping this accurate)
 
 | Statement | Source |
