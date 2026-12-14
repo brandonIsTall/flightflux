@@ -17,13 +17,17 @@ check it before publishing.
 
 ## Where it came from
 
-> **CONFIRM:** replace this paragraph with the real story if it's different.
+When I was in college in Los Angeles, my roommate lived in Chicago. And if there's one thing you need to know about these cities and winter, it's that January is brutally cold in Chicago and can be perfectly pleasant in LA. In early 2014, there was the Polar Vortex in the American Midwest and LA was it's usual warm self. 
 
-I spend a lot of time thinking about weather (Sunshyne is basically a weather app built around my calendar), and one day I got curious about what it actually feels like to step off a long flight. You board in a London drizzle and walk out into Dubai at 38°, and nobody really shows you that jump. So I wanted a way to see it for every flight in the sky at once.
+My memory is that on the day he flew back to LA, the temperature swing from takeoff to landing was 100 degrees Farenheit which only really makes sense for January 6th and there's no reason he would have returned a full week before classes resumed. 
+
+Spotty memory aside, I remember thinking when he shared this with me that it'd be interesting know which flights had the biggest temperature swings from takeoff to landing given the differences in climates between the two cities. 
+
+That curiosity sat dormant for several years before I returned to it and built Flight Flux to answer this question.
 
 ## What you're looking at
 
-Flight Flux is a slowly turning globe with about 150 long-haul flights on it, all of them in the air right now. Each route is a line that blends from the temperature where the plane took off to the forecast temperature where it's going to land.
+Flight Flux is a slowly turning globe with about 150 long-haul flights on it, all of them in the air right now. Each route is a line that blends from the temperature where the plane took off to the forecast temperature where and when it's going to land.
 
 - **Blue** is cold, **red** is hot, and a mild-to-mild flight stays a calm gray (the scale is centered on 15°C, which felt like the "neither" point).
 - The part of the route already flown is solid and the part still ahead is translucent, so you can tell at a glance how far along each plane is.
@@ -47,7 +51,7 @@ Search works on everything the server knows about though, so if your flight isn'
 
 The design rule I kept coming back to was that color only ever means temperature. Everything else on screen (buttons, panels, text) is cool grays, so the routes are always the most vivid thing in the frame and blue/red never doubles as "this is a link". I checked the color scale so colorblind viewers can still tell the cold and hot ends apart, and every number on screen also shows up as an actual number so color is never the only signal.
 
-It's dark only, b/c the glow on the lines, the city lights and the atmosphere just don't work on a light background. Numbers are set in a monospaced font (Geist Mono) so they read like instruments, and every animation had to justify itself in one line or it got cut. The globe spins because the data is live, the dashes on the route flow because that's the direction of travel, and so on.
+It's dark only, because the glow on the lines, the city lights and the atmosphere just don't work on a light background. Numbers are set in a monospaced font (Geist Mono) so they read like instruments, and only animations that served a clear purpose were built. The globe spins because the data is live, the dashes on the route flow because that's the direction of travel, and so on.
 
 My favorite piece is the loading screen, which I called the "Thermal Boot". When the app loads, a wireframe globe draws itself, planes ping in as positions arrive, routes trace out in gray, and then each line floods with color from the origin outward like a thermal camera warming up. It's tied to real loading progress, so it never fakes being done and it plays faster on repeat visits when the data is cached.
 
@@ -66,11 +70,11 @@ None of this shows up on screen, which I think is kind of the point. It just loo
 
 ## How I built it
 
-I built Flight Flux with Claude Code as a pair programmer. I wrote the plan first (what it should look like, the design rules, which free data sources to use), and then worked through it in phases: the server, the globe, the hover and detail panel, the cockpit, the loading sequence and the polish. The first full version came together in a couple of days, and the following weeks were mostly measuring how it behaved live and tuning it.
+I built Flight Flux with Claude Code . I wrote the plan first (what it should look like, the design rules, which free data sources to use), and then worked through it in phases: the server, the globe, the hover and detail panel, the cockpit, the loading sequence and the polish. The first full version came together in a couple of hours, and the following days were mostly measuring how it behaved live and tuning it.
 
 ## What's next
 
-Flight Flux is a non-commercial project, mostly b/c the free data it depends on is licensed for non-commercial use. I'll keep tuning how quickly new flights show up, and I'd like to get it running smoothly on more phones.
+Flight Flux is a hobby project meant to be educational and entertaining. It's non-commercial by design because the free data it depends on is licensed for non-commercial use. I'll keep tuning how quickly new flights show up, and I'd like to get it running smoothly on more phones.
 
 [Button: Launch Flight Flux → https://flightflux.brandonisaacjames.workers.dev]
 
